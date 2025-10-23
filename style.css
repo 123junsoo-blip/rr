@@ -1,0 +1,44 @@
+* {
+  background-color: black;
+}
+
+
+.front img{
+  width: 6vw;
+  height: auto;
+}
+
+.front h1{
+  font-size: 5vw;
+  text-align: center;
+  font-family: "Comic Sans MS";
+  color: white;
+}
+
+.front {
+  display: flex;
+  align-items: center;
+  gap: 2vw;
+  justify-content: center;
+}
+
+.front2 h3{
+  text-align: center;
+  margin-top: 0;
+  position: relative;
+  bottom: 3vw;
+  color:white
+}
+
+.cell {
+  border: 2px solid white;
+  width: 9vw;
+  height: 9vw;
+}
+
+.cells {
+  display: grid;
+  grid-template-columns: repeat(3, auto);
+  width: 27vw;
+  margin: auto;
+}
